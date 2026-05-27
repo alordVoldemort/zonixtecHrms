@@ -1,0 +1,10 @@
+﻿export { default as EmployeeDashboard } from './Dashboard';
+export { default as AttendancePage } from './Attendance';
+export { default as LeavePage } from './Leave';
+export { default as LeaveCalendarPage } from './LeaveCalendar';
+export { default as TasksPage } from './Tasks';
+export { default as PayslipPage } from './Payslip';
+export { default as DocumentsPage } from './Documents';
+export { default as ProfilePage } from './Profile';
+export { default as HelpPage } from './Help';
+export { default as MyProgressPage } from '../../../pages/tasks/MyProgress';

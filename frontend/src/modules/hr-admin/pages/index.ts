@@ -1,0 +1,17 @@
+export { HRDashboard } from './HRDashboard';
+export { EmployeeManagement } from './EmployeeManagement';
+export { PayrollManagement } from './PayrollManagement';
+export { InternPayslip } from './InternPayslip';
+export { HolidayManagement } from './HolidayManagement';
+export { SupportTickets } from './SupportTickets';
+export { HRReports } from './HRReports';
+export { HRAttendance } from './HRAttendance';
+export { HRLeaveManagement } from './HRLeaveManagement';
+export { HRDocuments } from './HRDocuments';
+export { HRProfile } from './HRProfile';
+export { default as HRLeaveCalendarPage } from './LeaveCalendar';
+export { HRHelp } from './HRHelp';
+export { HRAttendanceRequests } from './HRAttendanceRequests';
+export { HRMyAttendance } from './HRMyAttendance';
+export { default as HRAnnouncementManagement } from './HRAnnouncementManagement';
+export { HREmployeeInfoPage } from './HREmployeeInfoPage';

@@ -1,0 +1,14 @@
+export { TeamDashboard } from './TeamDashboard';
+export { LeaveApprovals } from './LeaveApprovals';
+export { TaskManagement } from './TaskManagement';
+export { TeamAttendance } from './TeamAttendance';
+export { AttendanceRegularization } from './AttendanceRegularization';
+export { TeamMembers } from './TeamMembers';
+export { default as Attendance } from './Attendance';
+export { default as Leave } from './Leave';
+export { default as LeaveCalendar } from './LeaveCalendar';
+export { default as Tasks } from './Tasks';
+export { default as Payslip } from './Payslip';
+export { default as Documents } from './Documents';
+export { default as Profile } from './Profile';
+export { default as Help } from './Help';

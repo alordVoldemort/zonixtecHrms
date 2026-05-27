@@ -1,0 +1,17 @@
+export { default as ManagerDashboard } from './ManagerDashboard';
+export { default as ManagerAttendancePage } from './ManagerAttendance';
+export { default as ManagerLeave } from './ManagerLeave';
+export { default as ManagerLeaveCalendarPage } from './LeaveCalendar';
+export { default as ManagerTasksPage } from './Tasks';
+export { default as TaskManagementPage } from './TaskManagement';
+export { default as ManagerPayslipPage } from './Payslip';
+export { default as ManagerDocumentsPage } from './Documents';
+export { default as ManagerProfilePage } from './Profile';
+export { default as ManagerHelpPage } from './Help';
+export { default as DepartmentAttendance } from './DepartmentAttendance';
+export { default as DepartmentLeaves } from './DepartmentLeaves';
+export { default as DepartmentTeams } from './DepartmentTeams';
+export { default as DepartmentReports } from './DepartmentReports';
+export { default as AIMonitoring } from './AIMonitoring';
+export { default as ProjectManagement } from './ProjectManagement';
+export { default as EmployeeProgressPage } from './EmployeeProgress';
